@@ -352,34 +352,33 @@
     <!-- Moral Machine -->
     <article class="proj">
       <div class="vbox">
-        <svg class="visual" viewBox="0 0 520 208" preserveAspectRatio="xMidYMid meet" role="img" aria-label="道德判斷貢獻度">
-          <rect x="0" y="0" width="520" height="208" fill="#f7fbfb"/>
-          <text x="22" y="34" font-size="14" fill="#16252a" font-weight="700">什麼主導人類的道德判斷？</text>
-          <text x="22" y="52" font-size="11" fill="#5d6f75">以 SHAP 拆解 18.7 萬筆衝突情境的特徵貢獻</text>
-          <!-- bar 1 -->
-          <text x="22" y="86" font-size="12.5" fill="#16252a">情境</text>
-          <rect x="92" y="74" width="372" height="18" rx="5" fill="#eef3f3"/>
-          <rect x="92" y="74" width="197" height="18" rx="5" fill="#15b8a6"/>
-          <text x="298" y="88" font-size="12" fill="#0c8b7f" font-weight="700">~53%</text>
-          <!-- bar 2 -->
-          <text x="22" y="124" font-size="12.5" fill="#16252a">個人特質</text>
-          <rect x="92" y="112" width="372" height="18" rx="5" fill="#eef3f3"/>
-          <rect x="92" y="112" width="93" height="18" rx="5" fill="#7fd6c9"/>
-          <text x="194" y="126" font-size="12" fill="#0c8b7f" font-weight="700">~25%</text>
-          <!-- bar 3 -->
-          <text x="22" y="162" font-size="12.5" fill="#16252a">文化背景</text>
-          <rect x="92" y="150" width="372" height="18" rx="5" fill="#eef3f3"/>
-          <rect x="92" y="150" width="71" height="18" rx="5" fill="#bfe7df"/>
-          <text x="172" y="164" font-size="12" fill="#0c8b7f" font-weight="700">~19%</text>
-          <text x="22" y="192" font-size="11" fill="#5d6f75">結論：情境的影響遠大於個人或文化 — 強力支持「情境主義」</text>
+        <svg class="visual" viewBox="0 0 520 208" preserveAspectRatio="xMidYMid meet" role="img" aria-label="選擇救守法少數的比例，東方組 54.28%，西方組 44.25%，南方組 44.84%。">
+          <rect width="520" height="208" fill="#f7fbfb"/>
+          <text x="22" y="31" font-size="15" fill="#16252a" font-weight="700">有多少次決策選擇救守法的少數人？</text>
+          <text x="22" y="51" font-size="11.5" fill="#5d6f75">93,562 次決策　｜　整體 45.14%　｜　虛線標示半數</text>
+          <text x="22" y="84" font-size="13" fill="#16252a">東方組</text>
+          <rect x="88" y="70" width="330" height="18" rx="4" fill="#dfebea"/>
+          <rect x="88" y="70" width="179.12" height="18" rx="4" fill="#098879"/>
+          <text x="433" y="84" font-weight="700" font-size="13" fill="#126359">54.28%</text>
+          <text x="22" y="121" font-size="13" fill="#16252a">西方組</text>
+          <rect x="88" y="107" width="330" height="18" rx="4" fill="#dfebea"/>
+          <rect x="88" y="107" width="146.03" height="18" rx="4" fill="#098879"/>
+          <text x="433" y="121" font-weight="700" font-size="13" fill="#126359">44.25%</text>
+          <text x="22" y="158" font-size="13" fill="#16252a">南方組</text>
+          <rect x="88" y="144" width="330" height="18" rx="4" fill="#dfebea"/>
+          <rect x="88" y="144" width="147.97" height="18" rx="4" fill="#098879"/>
+          <text x="433" y="158" font-weight="700" font-size="13" fill="#126359">44.84%</text>
+          <path d="M253 62V169" stroke="#26383d" stroke-dasharray="3 3"/>
+          <text x="22" y="190" font-size="11.5" fill="#5d6f75">分組依原研究的國家偏好指標，百分比以各組決策數為分母。</text>
         </svg>
       </div>
       <div class="body">
-        <div class="kicker">統計建模 · 可解釋性</div>
-        <h3>1,128 萬筆資料：道德判斷是天性還是情境？</h3>
-        <p>從全球 <strong>1,128 萬筆</strong>道德兩難資料精煉分析，用階層模型與 SHAP 發現「<strong>情境</strong>」對道德判斷的影響遠大於個人或文化背景，並誠實揭露資料本身的測量陷阱。</p>
-        <div class="ptags"><span>HLM 階層模型</span><span>XGBoost + SHAP</span><span>效果量導向</span></div>
-        <div class="acts"><a class="gh" href="https://github.com/Raymond-Chen-das/study_moral_judgment_law_utility" target="_blank" rel="noopener">GitHub →</a></div>
+        <div class="kicker">跨文化研究 · 統計重驗</div>
+        <h3>守法的一方人數較少時，人們會救誰？</h3>
+        <p>用 MIT Moral Machine 的 <strong>1,128 萬列</strong>資料重新配對每道題的兩個選項。符合條件的決策中，<strong>54.86%</strong> 選擇救人數較多的違規方。分析比較各組差異，並用不同使用者的作答測試預測模型。多數人只有一次符合條件的作答，難以判斷個人偏好是否穩定。</p>
+        <div class="ptags"><span>階層模型</span><span>XGBoost + SHAP</span><span>效果量</span></div>
+        <div class="acts"><a class="gh" href="https://github.com/Raymond-Chen-das/study_moral_judgment_law_utility" target="_blank" rel="noopener">GitHub →</a>
+          <a class="live" href="https://github.com/Raymond-Chen-das/study_moral_judgment_law_utility/blob/main/revision/report.pdf" target="_blank" rel="noopener">研究報告 PDF</a></div>
       </div>
     </article>
 
