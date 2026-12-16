@@ -127,7 +127,7 @@
       <div class="n"><b>96.8GB</b><span>最大處理資料量</span></div>
       <div class="n"><b>3</b><span>個線上可互動的作品（Demo＋儀表板）</span></div>
       <div class="n"><b>中英日三語</b><span>（JLPT N1·TOEIC 920）</span></div>
-      <div class="n"><b>92.54%</b><span>自建 AI 系統穩定度（代表作）</span></div>
+      <div class="n"><b>92.54%</b><span>專利初篩評分自洽指數（10 案）</span></div>
     </div>
   </div>
 </header>
@@ -185,13 +185,13 @@
           <!-- caption -->
           <text x="20" y="172" font-size="11.5" fill="#5d6f75">輸入 10,000 筆 USPTO 專利　·　200 次受控評估</text>
           <rect x="20" y="186" width="180" height="26" rx="13" fill="#06302c"/>
-          <text x="34" y="203" font-size="12" fill="#2bd4c0" font-weight="700">系統自洽性 92.54%</text>
+          <text x="34" y="203" font-size="12" fill="#2bd4c0" font-weight="700">評分自洽指數 92.54%</text>
         </svg>
       </div>
       <div class="body">
         <div class="kicker">★ 碩士論文 · 代表作</div>
-        <h3>會自己分析的「專利風險初篩」AI 系統</h3>
-        <p>讓技術人員用中文描述技術，系統就能跨語言檢索美國專利、由四個不同視角的 AI 代理並行評估侵權風險，再整合成風險分級。我從零<strong>獨立打造前後端</strong>（FastAPI + React），並以 200 次受控實驗證明它的行為穩定性達 <strong>92.54%</strong>，同時誠實界定它「能保證穩定、但不取代正式法律意見」。</p>
+        <h3>同一件專利問題，AI 每次會給出相近的評分嗎？</h3>
+        <p>以 FastAPI 和 React 建置專利初篩原型，讓四個 AI 代理分別評估檢索結果。共執行 200 次評估，其中第一層將 10 個案例各跑 5 次，平均自洽指數為 <strong>92.54%</strong>。指數衡量評分波動，無法判定法律意見是否正確。</p>
         <div class="ptags"><span>LLM 多代理</span><span>RAG / FAISS</span><span>FastAPI + React 全端</span><span>可遷移行為評估方法論</span></div>
         <div class="acts"><a class="muted">原始碼未公開，可於面談完整展示系統與成果</a></div>
       </div>
@@ -202,8 +202,8 @@
       <img class="visual" src="./assets/taiwan_sentiment_space.png" alt="3D 情緒空間視覺化">
       <div class="body">
         <div class="kicker">LLM 應用 · 工程嚴謹</div>
-        <h3>用 AI 讀懂網路情緒、預測股市轉折</h3>
-        <p>把 PTT 鄉民的推噓和反諷交給 Claude 判讀真實情緒，再用自寫的最佳化演算法找出「情緒驅動」的盤勢訊號。在嚴格的時間切分下準確率 <strong>62%</strong>（基準 59.2%），並主動抓出、修掉一般人容易忽略的「資料偷看」偏誤，全程用單元測試與 CI 把關。</p>
+        <h3>用 AI 讀股板留言，比看推噓數更準嗎？</h3>
+        <p>用 PTT 與 Google Trends 資料預測下一交易日漲跌。263 天中，兩種方法同時發出訊號的 <strong>41 天</strong>，預測方向完全相同，和每天都猜漲一樣都答對 22 天。這次回測未能證實語意分類能提升命中率。</p>
         <div class="ptags"><span>LLM 語義分類</span><span>PSO 最佳化</span><span>時間序列</span><span>pytest / CI</span></div>
         <div class="acts"><a class="gh" href="https://github.com/Raymond-Chen-das/taiwan-stock-sentiment-forecast" target="_blank" rel="noopener">GitHub →</a></div>
       </div>
@@ -211,11 +211,11 @@
 
     <!-- SER -->
     <article class="proj">
-      <img class="visual" src="./assets/ser_tsne.png" alt="語音情緒嵌入空間 t-SNE">
+      <img class="visual" src="./assets/ser_tsne.png" alt="開發階段語音嵌入 t-SNE，包含訓練樣本">
       <div class="body">
         <div class="kicker">深度學習 · 已上線</div>
-        <h3>讓電腦聽得出「情緒」——換環境也不失準</h3>
-        <p>比較 6 種模型 × 3 種聲音特徵，發現真正關鍵的是「特徵」而非模型（準確率從 ~49% 一路拉到 <strong>73.9%</strong>），並用最嚴格的<strong>跨資料庫</strong>測試證明它換錄音環境仍可用。已部署成<strong>線上服務</strong>，任何人都能上傳語音、當場聽結果。</p>
+        <h3>語音情緒辨識，換一批錄音還準嗎？</h3>
+        <p>讓模型輪流在沒參與訓練的語料庫上接受測試。wav2vec 2.0 在四個語料庫的平均準確率為 <strong>52.2%</strong>，各庫介於 29.1% 到 64.6%。若每段錄音都算一票，11,318 段中答對 4,570 段，準確率為 40.4%。</p>
         <div class="ptags"><span>PyTorch</span><span>wav2vec 2.0 微調</span><span>跨語料庫驗證</span><span>Hugging Face</span></div>
         <div class="acts">
           <a class="live" href="https://huggingface.co/spaces/RaymondChendas/speech-emotion-recognition" target="_blank" rel="noopener">🎧 線上試用</a>
@@ -229,9 +229,9 @@
       <img class="visual" src="./assets/so_network.png" alt="技術社群知識網路圖">
       <div class="body">
         <div class="kicker">大規模資料工程 · 統計</div>
-        <h3>從 96.8GB 資料看 ChatGPT 如何重塑工程師社群</h3>
-        <p>串流處理近 <strong>6,000 萬筆</strong>全球工程師問答（<strong>96.8GB</strong>），用社群網路分析量化「技術社群的知識邊界」，並發現 ChatGPT 問世後，AI 領域的知識連結幾乎<strong>完全重組</strong>（相似度只剩 0.21）。</p>
-        <div class="ptags"><span>polars 串流 ETL</span><span>NetworkX</span><span>社群網路分析</span><span>統計顯著性檢定</span></div>
+        <h3>ChatGPT 發布前後，哪些技術常被一起討論？</h3>
+        <p>從 Stack Overflow 的問答資料建立標籤共現網路。只看 20 個大型語言模型標籤，前後相似度為 <strong>0.209</strong>。擴大至 97 個 AI 與機器學習標籤則為 <strong>0.906</strong>。局部變化較大，成因仍需其他證據。</p>
+        <div class="ptags"><span>polars 串流 ETL</span><span>NetworkX</span><span>社群網路分析</span><span>餘弦相似度</span></div>
         <div class="acts"><a class="gh" href="https://github.com/Raymond-Chen-das/social-network-analysis" target="_blank" rel="noopener">GitHub →</a></div>
       </div>
     </article>
@@ -247,20 +247,20 @@
           <text x="77" y="126" font-size="11" fill="#5d6f75" text-anchor="middle">位使用者</text>
           <rect x="140" y="56" width="114" height="92" rx="11" fill="#fff" stroke="#e6e3fb"/>
           <text x="197" y="102" font-size="23" fill="#7c6cf0" font-weight="800" text-anchor="middle">1,031</text>
-          <text x="197" y="126" font-size="11" fill="#5d6f75" text-anchor="middle">高品質配對</text>
+          <text x="197" y="126" font-size="11" fill="#5d6f75" text-anchor="middle">醒來日配對</text>
           <rect x="260" y="56" width="114" height="92" rx="11" fill="#fff" stroke="#e6e3fb"/>
-          <text x="317" y="102" font-size="23" fill="#7c6cf0" font-weight="800" text-anchor="middle">99.8%</text>
-          <text x="317" y="126" font-size="11" fill="#5d6f75" text-anchor="middle">PCA 解釋變異</text>
+          <text x="317" y="102" font-size="23" fill="#7c6cf0" font-weight="800" text-anchor="middle">917</text>
+          <text x="317" y="126" font-size="11" fill="#5d6f75" text-anchor="middle">前日活動配對</text>
           <rect x="380" y="56" width="114" height="92" rx="11" fill="#fff" stroke="#e6e3fb"/>
-          <text x="437" y="102" font-size="26" fill="#7c6cf0" font-weight="800" text-anchor="middle">2</text>
-          <text x="437" y="126" font-size="11" fill="#5d6f75" text-anchor="middle">行為群體</text>
-          <text x="26" y="180" font-size="11" fill="#8a89a8">真實穿戴數據 · 2020/10–2023/6 · 平衡型 vs 活躍型</text>
+          <text x="437" y="102" font-size="26" fill="#7c6cf0" font-weight="800" text-anchor="middle">52</text>
+          <text x="437" y="126" font-size="11" fill="#5d6f75" text-anchor="middle">人曾跨群</text>
+          <text x="26" y="180" font-size="11" fill="#8a89a8">真實穿戴數據 · 2020/04–2023/06 · 同一人可有多天紀錄</text>
         </svg>
       </div>
       <div class="body">
         <div class="kicker">真實數據 · 互動儀表板</div>
-        <h3>把穿戴裝置的睡眠數據變成看得懂的儀表板</h3>
-        <p>用真實的智慧手環睡眠 × 活動數據做完整多變量分析，最後做成一個<strong>任何人都能點開互動瀏覽</strong>的線上儀表板。處理第三方個資時也落實資料治理（個資隔離、只公開彙總、提供合成假資料）。</p>
+        <h3>從前一天的活動量，能推估睡多久嗎？</h3>
+        <p>先把活動紀錄和睡眠日期對齊，再讓每個人的資料只出現在訓練或測試的其中一邊。917 筆配對中，模型預測誤差為 <strong>1.50 小時</strong>，略高於直接猜訓練集平均的 1.48 小時。互動報告只公開彙總結果。</p>
         <div class="ptags"><span>多變量統計</span><span>互動式儀表板</span><span>GitHub Pages</span><span>資料治理</span></div>
         <div class="acts">
           <a class="live" href="https://raymond-chen-das.github.io/garmin-multivariate-analysis/" target="_blank" rel="noopener">📊 開啟互動儀表板</a>
@@ -272,16 +272,16 @@
     <!-- SECOM（製造業數據分析主打，置於核心群）-->
     <article class="proj">
       <div class="vbox">
-        <svg class="visual" viewBox="0 0 520 208" preserveAspectRatio="xMidYMid meet" role="img" aria-label="SECOM 三範式 PR-AUC 同尺對照">
+        <svg class="visual" viewBox="0 0 520 208" preserveAspectRatio="xMidYMid meet" role="img" aria-label="SECOM 三範式 開發集平均精確率比較">
           <rect x="0" y="0" width="520" height="208" fill="#eef1f6"/>
           <text x="24" y="30" font-size="13" fill="#2b3a55" font-weight="700">SECOM — 半導體製程瑕疵偵測</text>
-          <text x="24" y="47" font-size="10.5" fill="#6b7785">三範式同尺對照 · PR-AUC（條越長＝越能揪出瑕疵）</text>
+          <text x="24" y="47" font-size="10.5" fill="#6b7785">開發集平均精確率 AP · 右側百分比為相對 XGBoost 的比值</text>
           <!-- axis origin -->
           <line x1="158" y1="56" x2="158" y2="164" stroke="#d4dae3" stroke-width="1"/>
           <!-- Row1 XGBoost -->
           <text x="150" y="74" font-size="10" fill="#44505e" text-anchor="end">XGBoost·監督</text>
           <rect x="158" y="62" width="286" height="16" rx="4" fill="#3b53d6"/>
-          <text x="450" y="75" font-size="10.5" fill="#2b3a55" font-weight="600">0.183 <tspan fill="#3b53d6" font-weight="700">上限</tspan></text>
+          <text x="450" y="75" font-size="10.5" fill="#2b3a55" font-weight="600">0.183 <tspan fill="#3b53d6" font-weight="700">基準</tspan></text>
           <!-- Row2 IsolationForest -->
           <text x="150" y="101" font-size="10" fill="#44505e" text-anchor="end">IsolationForest</text>
           <rect x="158" y="89" width="179" height="16" rx="4" fill="#e0573f"/>
@@ -296,16 +296,16 @@
           <text x="323" y="156" font-size="10.5" fill="#2b3a55" font-weight="600">0.102 <tspan fill="#16a085" font-weight="700">55%</tspan></text>
           <!-- random baseline (drawn on top so it reads as the bar that all models beat) -->
           <line x1="278" y1="56" x2="278" y2="164" stroke="#9aa3ad" stroke-width="1.2" stroke-dasharray="4 3"/>
-          <text x="282" y="54" font-size="9.5" fill="#9aa3ad">隨機 0.077</text>
+          <text x="282" y="54" font-size="9.5" fill="#9aa3ad">瑕疵率 0.077</text>
           <!-- caption -->
-          <text x="24" y="192" font-size="11" fill="#5d6f75">不用瑕疵標籤的異常偵測 ≈ 監督式 62–63%　·　590 感測特徵 · fail 6.64%</text>
+          <text x="24" y="192" font-size="11" fill="#5d6f75">1,175 筆開發資料中有 90 筆瑕疵 · AP 衡量整體排序表現</text>
         </svg>
       </div>
       <div class="body">
         <div class="kicker">製程瑕疵偵測 · 不平衡學習</div>
-        <h3>瑕疵標籤又少又貴，還能教 AI 揪出不良品嗎？</h3>
-        <p>半導體生產線上每片晶圓有 <strong>590 個匿名感測器</strong>讀數，但只有 <strong>6.64%</strong> 是瑕疵品——標籤又少又貴。我把監督式 XGBoost 和兩種<strong>異常偵測</strong>（Isolation Forest、Autoencoder）放到<strong>同一把尺</strong>上比，發現<strong>完全不用瑕疵標籤</strong>的異常偵測能達到監督式 <strong>62–63%</strong> 的辨識力。全程禁用會騙人的 accuracy（全猜良品有 92% 卻抓不到半個瑕疵）、改用 PR-AUC，再以<strong>成本敏感門檻</strong>接到「漏檢 vs 誤殺」的真實決策；最後用獨立稽核確認沒有資料洩漏，並誠實揭露方法的天花板。</p>
-        <div class="ptags"><span>三範式同尺對照</span><span>半監督異常偵測</span><span>PR-AUC／成本決策</span><span>防洩漏＋壓力測試</span></div>
+        <h3>如果只能查 59 筆，能找出多少瑕疵？</h3>
+        <p>在 SECOM 開發資料中，依各模型的折外分數挑前 5% 查驗。90 筆瑕疵中，<strong>XGBoost 找到 15 筆</strong>，只用已知合格品訓練的 Autoencoder 找到 10 筆，訓練時不看標籤的 Isolation Forest 找到 9 筆。實際取捨還要看漏檢和誤報成本。</p>
+        <div class="ptags"><span>三範式同尺對照</span><span>半監督異常偵測</span><span>PR-AUC／成本決策</span><span>時間外推</span></div>
         <div class="acts"><a class="gh" href="https://github.com/Raymond-Chen-das/SECOM_defect_detection" target="_blank" rel="noopener">GitHub →</a></div>
       </div>
     </article>
@@ -324,7 +324,7 @@
           <rect x="130" y="70" width="104" height="72" rx="9" fill="#15b8a6" stroke="#0c8b7f"/>
           <text x="182" y="92" font-size="12" fill="#eafffb" text-anchor="middle" font-weight="700">四模型訓練</text>
           <text x="182" y="110" font-size="10.5" fill="#dffff8" text-anchor="middle">OLS · RF</text>
-          <text x="182" y="125" font-size="10.5" fill="#dffff8" text-anchor="middle">NN · XGBoost</text>
+          <text x="182" y="125" font-size="10.5" fill="#dffff8" text-anchor="middle">MLP · XGBoost</text>
           <line x1="236" y1="106" x2="250" y2="106" stroke="#9fc7c0" stroke-width="2"/><polygon points="250,101 258,106 250,111" fill="#9fc7c0"/>
           <rect x="260" y="78" width="80" height="56" rx="9" fill="#fff" stroke="#cfe7e2"/>
           <text x="300" y="102" font-size="12" fill="#16252a" text-anchor="middle">IC 預測</text>
@@ -337,13 +337,13 @@
           <rect x="468" y="78" width="44" height="56" rx="9" fill="#eafaf7" stroke="#bfe7df"/>
           <text x="490" y="100" font-size="10.5" fill="#0c8b7f" text-anchor="middle">績效</text>
           <text x="490" y="116" font-size="9" fill="#5d6f75" text-anchor="middle">評估</text>
-          <text x="22" y="174" font-size="11.5" fill="#5d6f75">滾動視窗每月重訓四種模型 · 系統性比較 · 約 1,660 行 Python</text>
+          <text x="22" y="174" font-size="11.5" fill="#5d6f75">140 個月 · 3 個因子 · 比較四個模型與歷史均值</text>
         </svg>
       </div>
       <div class="body">
         <div class="kicker">機器學習 · 量化投資</div>
-        <h3>用四種機器學習模型挑台股因子、組投資組合</h3>
-        <p>完整跑過「資料 → 四種模型訓練 → 預測 → 投組 → 績效」的量化投資流程，系統性比較 OLS、隨機森林、神經網路與 XGBoost 哪個最會挑因子（約 1,660 行 Python）。</p>
+        <h3>預測台股因子的表現，能勝過歷史平均嗎？</h3>
+        <p>逐月重訓四個模型，比較三個因子和下月報酬的相關性。<strong>420 筆預測</strong>合併計算，四個模型的誤差都比歷史均值高。隨機森林在一組投組的累積毛報酬較高，但最大回撤也較深，回測未計交易成本。</p>
         <div class="ptags"><span>四模型比較</span><span>端到端 pipeline</span><span>滾動重訓</span></div>
         <div class="acts"><a class="gh" href="https://github.com/Raymond-Chen-das/intelligent-transaction" target="_blank" rel="noopener">GitHub →</a></div>
       </div>
@@ -398,7 +398,7 @@
           <text x="158" y="143" font-size="10.5" fill="#5A5147">16.5% 高價值客</text>
           <line x1="274" y1="66" x2="274" y2="150" stroke="#1C1814" stroke-opacity="0.16"/>
           <text x="290" y="106" font-size="34" fill="#C1432B" font-weight="800">1.8×</text>
-          <text x="290" y="128" font-size="10.5" fill="#5A5147">複購名單</text>
+          <text x="290" y="128" font-size="10.5" fill="#5A5147">回溯排序</text>
           <text x="290" y="143" font-size="10.5" fill="#5A5147">top-decile lift</text>
           <line x1="406" y1="66" x2="406" y2="150" stroke="#1C1814" stroke-opacity="0.16"/>
           <text x="422" y="106" font-size="28" fill="#1F4D43" font-weight="800">0.72%</text>
@@ -409,9 +409,9 @@
       </div>
       <div class="body">
         <div class="kicker">SQL · 客戶分析 · 資料分析師主打</div>
-        <h3>從 9 張交易表回答「客戶是誰、誰會回來」</h3>
-        <p>用 <strong>SQL</strong> 在 SQLite 串接交易資料，分析 9.3 萬名客戶的購買行為，透過 RFM 與 K-means 分群，追蹤各月新客的留存率。模型用首單資料排序，包含下單後才取得的<strong>配送與評分資訊</strong>。本次樣本中，首單準時與否和複購的關聯、複購與未複購兩組的首單評分差異均<strong>未達統計顯著</strong>。</p>
-        <div class="ptags"><span>SQL（NTILE/window/cohort）</span><span>RFM / K-means</span><span>防洩漏建模</span><span>假設檢定</span></div>
+        <h3>哪些客戶會再買？先確認何時能知道答案</h3>
+        <p>用 SQL 串接 9 張交易表，分析客群和留存。1,976 位在 180 天內再下單的客戶中，<strong>1,001 位</strong>在首單送達或最後一筆評價回覆前就已再下單。含配送與評分的模型可用來回顧，無法直接在下單當下選人。首單準時與否和複購的關聯未達統計顯著。</p>
+        <div class="ptags"><span>SQL（NTILE/window/cohort）</span><span>RFM / K-means</span><span>特徵時點核對</span><span>假設檢定</span></div>
         <div class="acts">
           <a class="live" href="https://raymond-chen-das.github.io/olist-customer-analysis/" target="_blank" rel="noopener">📊 開啟互動儀表板</a>
           <a class="gh" href="https://github.com/Raymond-Chen-das/olist-customer-analysis" target="_blank" rel="noopener">GitHub →</a>
